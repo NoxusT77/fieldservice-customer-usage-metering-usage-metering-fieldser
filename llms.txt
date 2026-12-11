@@ -1,0 +1,19 @@
+# fieldservice-customer-usage-metering-usage-metering-fieldser
+
+> Typed Python usage events for privacy-conscious field-service billing.
+
+## What this repository proves
+
+User outcome: A typed work-order decision boundary with an account API client.
+Use case: field-service billing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `account.usage.timeseries`
+
+Infrai capabilities used: account.keys.create, account.budget.set, account.usage.timeseries
+Runnable entry points: see README.md
+Verification sources: `tests/test_usage_meter.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
